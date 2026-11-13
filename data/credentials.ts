@@ -12,14 +12,14 @@ export interface Credential {
 
 export const credentials: Credential[] = [
   {
-    title: "brownbag",
+    title: "polli.page",
     description:
-      "A social network for sharing, saving, and discovering recipes federated over the AT protocol. ",
+      "A search engine that focuses on what you're looking for. No ads, no lag, and no friction",
     category: "project",
     completed: false,
-    date: "2026 - Present",
-    href: "https://brownbag.polli.page",
-    highlight: false,
+    date: "2025 - Present",
+    href: "https://polli.page",
+    highlight: true,
   },
   {
     title: "Bachelor's in Software Engineering",
@@ -30,13 +30,13 @@ export const credentials: Credential[] = [
     date: "2025 - Present",
   },
   {
-    title: "polli.page",
+    title: "brownbag",
     description:
-      "A search engine that goes to the best site instead of listing results. No ads, no lag, and no friction",
+      "A social network for sharing, saving, and discovering recipes federated over the AT protocol. ",
     category: "project",
-    completed: true,
-    date: "2025 - 2026",
-    href: "https://polli.page",
+    completed: false,
+    date: "2026 - Present",
+    href: "https://brownbag.polli.page",
     highlight: false,
   },
   {
