@@ -24,7 +24,7 @@ export const credentials: Credential[] = [
   {
     title: "Bachelor's in Software Engineering",
     description:
-      "University of Calgary — Socond Year",
+      "University of Calgary — Second Year",
     category: "education",
     completed: false,
     date: "2025 - Present",
@@ -51,7 +51,7 @@ export const credentials: Credential[] = [
   {
     title: "Cargo TUI",
     description:
-      "A terminal user interface for managing Rust projects without memorizing cargo commands. It is written is Rust and uses Ratatui",
+      "A terminal user interface for managing Rust projects without memorizing cargo commands. It's written in Rust and uses Ratatui.",
     category: "project",
     href: "https://github.com/Samarinara/cargotui",
     completed: true,
@@ -95,7 +95,7 @@ export const credentials: Credential[] = [
   {
     title: "Young Defenders of the North Winner",
     description:
-      "First place in the Young Defenders of the North Hack-a-thon, focused on digital forensics and real-time adaptaility.",
+      "First place in the Young Defenders of the North Hack-a-thon, focused on digital forensics and real-time adaptability.",
     category: "experience",
     completed: true,
     date: "2025",
